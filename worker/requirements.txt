@@ -1,0 +1,7 @@
+SQLAlchemy[asyncio]==2.0.35
+asyncpg==0.29.0
+aio-pika==9.4.3
+redis==5.0.8
+prometheus-client==0.20.0
+orjson==3.10.7
+python-dotenv==1.0.1
